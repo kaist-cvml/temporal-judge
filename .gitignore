@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+
+# Environments and secrets
+.env
+.venv/
+
+# Data, caches, and model outputs
+data/
+cache/
+outputs/
+logs/
+wandb/
+*.pt
+*.safetensors
+*.npy
+*.npz
+*.mp4
+*.avi
+
+# OS and editors
+.DS_Store
+.vscode/
+.idea/
